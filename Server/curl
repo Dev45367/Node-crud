@@ -1,0 +1,15 @@
+curl --location 'http://localhost:3000/send-mails' \
+--header 'Content-Type: application/json' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+  "emails": [
+      {
+      "name": "Anil",
+      "email": "anil@mailinator.com"
+    }, 
+     {
+        "name":"Kumar",
+        "email":"Dev@mailinator.com"
+    }
+  ]
+}'
